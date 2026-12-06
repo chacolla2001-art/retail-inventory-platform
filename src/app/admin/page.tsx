@@ -132,7 +132,7 @@ export default async function AdminDashboard() {
                     <p className="text-xs text-gray-400">{u.email}</p>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className={`text-xs px-2 py-0.5 rounded capitalize ${u.role === "admin" ? "bg-purple-100 text-purple-700" : u.role === "manager" ? "bg-blue-100 text-blue-700" : "bg-gray-100 text-gray-600"}`}>{u.role}</span>
+                    <span className={`text-xs px-2 py-0.5 rounded capitalize ${u.role === "admin" ? "bg-brand-100 text-brand-700" : u.role === "manager" ? "bg-blue-100 text-blue-700" : "bg-gray-100 text-gray-600"}`}>{u.role}</span>
                     <span className={`w-2 h-2 rounded-full bg-green-500`}></span>
                   </div>
                 </div>
